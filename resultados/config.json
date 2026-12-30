@@ -1,0 +1,104 @@
+{
+  "ARQUIVO_TRATADO": "resultados/dados_tratados_Campos.csv",
+  "BACIAS": [
+    "Campos"
+  ],
+  "EXCLUIR_PREFIXO_8": true,
+  "MIN_MESES_POS_PICO": 60,
+  "MIN_FRAC_ATIVO": 0.7,
+  "PARADA_MIN_MESES": 6,
+  "MIN_HIST": 24,
+  "LOOKBACK": 24,
+  "HORIZONTE": 12,
+  "PASSO_ORIGEM_TREINO": 6,
+  "PASSO_ORIGEM_TESTE": 12,
+  "B_MAX": 1.0,
+  "N_FOLDS": 5,
+  "FRAC_VALIDACAO": 0.15,
+  "EPOCHS": 100,
+  "BATCH": 256,
+  "PACIENCIA": 10,
+  "SEED": 42,
+  "SEEDS": [
+    42,
+    7,
+    2026
+  ],
+  "VARIANTES_HIBRIDO": [
+    "res",
+    "res+q"
+  ],
+  "BUSCAR_HIPERPARAMETROS": true,
+  "N_TENTATIVAS": 15,
+  "ESPACO": {
+    "TCN": {
+      "filtros": [
+        16,
+        32,
+        64
+      ],
+      "kernel": [
+        2,
+        3
+      ],
+      "dropout": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "lr": [
+        0.001,
+        0.0005
+      ]
+    },
+    "LSTM": {
+      "unidades": [
+        32,
+        64,
+        128
+      ],
+      "camadas": [
+        1,
+        2
+      ],
+      "dropout": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "lr": [
+        0.001,
+        0.0005
+      ]
+    }
+  },
+  "FRAC_BUSCA": 0.15,
+  "HP": {
+    "TCN": {
+      "filtros": 16,
+      "kernel": 2,
+      "dropout": 0.1,
+      "lr": 0.001
+    },
+    "Arps-TCN": {
+      "filtros": 64,
+      "kernel": 2,
+      "dropout": 0.1,
+      "lr": 0.001
+    },
+    "Arps-LSTM": {
+      "unidades": 32,
+      "camadas": 1,
+      "dropout": 0.0,
+      "lr": 0.0005
+    }
+  },
+  "VERSOES": {
+    "python": "3.12.7",
+    "tensorflow": "2.19.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.13.1"
+  }
+}

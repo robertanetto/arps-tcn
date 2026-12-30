@@ -1,0 +1,14 @@
+# Python 3.12
+# Versões usadas nos resultados da dissertação
+tensorflow==2.19.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+scipy==1.13.1
+keras==3.10.0
+
+# Leitura das planilhas, gráficos e notebook
+openpyxl
+matplotlib
+seaborn
+jupyter

@@ -1,0 +1,17 @@
+ganho_vs_Arps,count,cenario,faixa
+3.143870312654265,149,Qualidade do ajuste Arps (R² log),-0.10 a 0.19
+3.0349744312586147,148,Qualidade do ajuste Arps (R² log),0.19 a 0.43
+2.1416283024226033,148,Qualidade do ajuste Arps (R² log),0.43 a 0.65
+1.9770062591858988,149,Qualidade do ajuste Arps (R² log),0.65 a 0.95
+2.1475408844822574,149,Ruído do resíduo no histórico,0.07 a 0.20
+2.051159615329345,148,Ruído do resíduo no histórico,0.20 a 0.28
+2.871777386052944,148,Ruído do resíduo no histórico,0.28 a 0.40
+2.855707823362245,149,Ruído do resíduo no histórico,0.40 a 1.35
+2.707599672206097,136,Expoente b,-0.01 a 0.10
+2.2249622489836334,79,Expoente b,0.10 a 0.50
+2.455333007815743,94,Expoente b,0.50 a 0.90
+2.428877872843472,285,Expoente b,0.90 a 1.01
+2.3441659762638736,149,Vazão de referência (bbl/dia),12.62 a 538.95
+2.921912645553623,148,Vazão de referência (bbl/dia),"538.95 a 1,702.84"
+2.4445983461831045,148,Vazão de referência (bbl/dia),"1,702.84 a 3,149.84"
+1.8974813829000539,149,Vazão de referência (bbl/dia),"3,149.84 a 18,320.18"
